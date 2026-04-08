@@ -1,0 +1,367 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: poppins;
+    background-color: #201e29;
+    color: #fff;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #1a1922;
+    color: #fff;
+    height: 70px;
+}
+
+.left-LOGO img{
+    width: 120px;
+    margin-top: 5px;
+    border-radius: 20px;
+} 
+.mid ul{
+    display: flex;
+    list-style: none;
+}
+.mid ul li{
+    padding: 0px 16px;
+}
+.mid ul li a{
+    text-decoration: none;
+    color: white;
+}
+.mid ul li a:hover{
+    color: #c41e47;
+}
+.btn{
+    padding: 9px 15px;
+    background-color: #1a1922;
+    color: white;    
+    border: 2px solid#c41e47;
+    font-weight: bolder;
+}
+.btn:hover{
+    background-color: #c41e47;
+    color: white;    
+    cursor: pointer;
+}
+
+feedbacks-hero-section img{
+    
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    width: 2000px;
+    
+}
+
+.feedback-hero-section{
+    position: relative;
+}
+.feedback-hero-section img{
+    width: 100%;
+}
+
+.feedback-hero-text{
+    position: absolute;
+    top: 0;
+    margin: 120px 100px;
+}
+
+.feedback-hero-text h1{
+    font-weight: bolder;
+    font-size: 70px;
+    margin: 0;
+}
+.feedback-hero-text p{
+    font-weight: bold;
+    margin: 0;
+    opacity: 0.8;
+    display: flex;
+    justify-content: center;
+}
+
+.heading{
+    font-family: Bebas Neue;
+    font-size: 1em; 
+    margin-top: 50px; 
+    margin-left: -100px;
+}
+
+
+.form-container-login {
+    margin-top: 100px; 
+    margin-left: 240px; 
+    width: 800px;
+    padding: 20px; 
+    border: 1px solid #ccc;
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.241); 
+    font-family: Arial, sans-serif; 
+    background-color: #00000080; 
+    border: none;
+    position: absolute;
+    bottom: -650px;
+
+  }
+
+.form-container-login label{
+    font-family: Bebas Neue;
+    font-size: 3em;
+}
+  
+.feedback-section img
+{
+  z-index: -1;
+  width: 100%;
+  position: relative;
+}
+h1 {
+    text-align: center; 
+    color: #f12547; 
+}
+
+  label {
+    display: block; 
+    margin-bottom: 35px; 
+    font-weight: bold; 
+    color: #ffffffd4;
+  }
+  
+  input,
+  textarea {
+    width: 100%; 
+    padding: 10px; 
+    margin-bottom: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit; 
+    box-sizing: border-box; 
+  }
+
+  #error-message-email {
+    display: none; 
+    font-size: 20px;
+    color: red; 
+    margin-bottom: 10px;
+  }
+  #error-message-feedback {
+    display: none; 
+    font-size: 20px;
+    color: red; 
+    margin-bottom: 10px;
+  }
+  
+
+  .submit {
+    width: 20%; 
+    padding: 10px;
+    background-color:#f12547 ; 
+    color: white;
+    border: none; 
+    border-radius: 5px; 
+    font-size: 16px; 
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s; 
+  }
+  
+  button:hover {
+    background-color: #edf4fb39;
+  }
+  
+ 
+
+  .footer{
+    padding-top: 40px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #1a1922;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.158);
+}
+
+.footer ul{
+    list-style: none;
+}
+
+.footer ul{
+    padding: 0;
+}
+.footer .footer-left ul li a{
+    text-decoration: none;
+    color: #fff;
+}
+.footer .footer-right ul li{
+    display: flex;
+    align-items: center;
+    padding: 10px 0px;
+    opacity: 0.7;
+}
+.footer .footer-left ul li{
+    padding: 5px;
+    opacity: 0.7;
+}
+.footer-right ul li img{
+    width: 20px;
+    padding: 0px 10px;
+}
+
+.copyright{
+    opacity: 0.5;
+    background-color: #141318;
+    color: #fff;
+    padding: 33px 240px;
+    justify-content: center;
+    
+}
+
+  @media (max-width: 1000px)
+{
+    nav ul li a{
+        font-size: 13px;
+    }
+
+    .feedback-hero-text{
+        margin: 40px 100px;
+    }
+
+  
+    .feedback-section{
+        height: 500px;
+    }
+    .feedback-section img{
+        height: 500px;
+    }
+    .form-container-login{
+        width: 500px;
+        height: 370px;
+        margin: 1065px 50px;
+    }
+    .form-container-login form{
+        padding-left: 20px;
+    }
+    .form-container-login h1{
+        font-size: 20px;
+    }
+    .form-container-login button{
+        width: 120px;
+    }
+    
+    label{
+        font-weight: 100;
+        margin: 0;
+    }
+
+    input,
+    textarea{
+    width: 450px;
+    height: 20px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+
+    .mid ul {
+        flex-direction: column;
+        display: flex;
+        padding: 0;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .btn {
+        margin-top: 10px;
+    }
+
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-left,
+    .footer-right {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    .footer .footer-right ul li{
+        justify-content: center;
+    }
+
+    .copyright{
+        padding: 0px 50px;
+        
+    }
+}
+
+@media (max-width: 540px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    .feedback-hero-text {
+        margin: 0px 20px;
+    }
+
+    .feedback-hero-text h1{
+        font-size: 30px;
+    }
+
+    .sub9{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .feedback-section{
+        height: 500px;
+    }
+    .feedback-section img{
+        height: 500px;
+    }
+    .form-container-login{
+        width: 250px;
+        height: 370px;
+        margin: 310px 50px;
+    }
+    .form-container-login form{
+        padding-left: 20px;
+    }
+    .form-container-login h1{
+        font-size: 20px;
+    }
+    .form-container-login button{
+        width: 120px;
+    }
+    
+    label{
+        font-weight: 100;
+        margin: 0;
+    }
+
+    input,
+    textarea{
+    width: 200px;
+    height: 20px;
+    }
+
+
+    .btn {
+        font-size: 0.875rem;
+    }
+
+    .footer-right ul li img {
+        width: 16px; 
+    }
+}
